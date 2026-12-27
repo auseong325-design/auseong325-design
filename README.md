@@ -1,6 +1,6 @@
 # Auseong
 
-I build homebrew apps, desktop tools and Korean localization patches in South Korea.
+I'm a high school student from South Korea with an interest in software development and older gaming hardware. I'm learning to build software through homebrew apps, desktop tools and Korean localization projects.
 
 ## How I work
 
