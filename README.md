@@ -2,6 +2,10 @@
 
 I build homebrew apps, desktop tools and Korean localization patches in South Korea.
 
+## How I work
+
+I make extensive use of AI coding agents, including Claude and Codex, for implementation, debugging, research and documentation. I focus on project direction, feature design, testing and iterative refinement.
+
 ## [Fliptune](https://github.com/auseong325-design/fliptune)
 
 A free music player for Nintendo DSi, DS and DS Lite, with a Windows companion. On DSi, you can follow synced lyrics or open the drawer and play with 13 interactive toys while the music plays.
